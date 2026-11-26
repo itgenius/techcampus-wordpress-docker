@@ -1,0 +1,30 @@
+# Variables d'environnement
+.env
+.env.*
+!.env.example
+
+# WordPress - conserver uniquement notre thème
+wp-data/*
+!wp-data/themes/
+
+wp-data/themes/*
+!wp-data/themes/techcampus/
+
+# Base de données et sauvegardes
+*.sql
+*.sql.gz
+backups/
+
+# Logs
+*.log
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Éditeurs
+.vscode/
+.idea/
+
+# Dépendances
+node_modules/
